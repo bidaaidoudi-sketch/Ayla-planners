@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ayla Planners</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f8f5f2;
+    color: #333;
+}
+
+header {
+    background: #8b5e83;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    width: 260px;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.price {
+    color: #8b5e83;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    background: #8b5e83;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">Ayla Planners</div>
+<p>Elegance in every detail ✨</p>
+</header>
+
+
+<section class="products">
+
+<div class="card">
+<img src="product8.jpg">
+<h3>cadre photo -chambre-</h3>
+<p>cadre photo personnalise pour couple</p>
+<p class="price">3000 DA</p>
+
+<button onclick="order('Ayla Planners')">
+اطلب الآن
+</button>
+</div>
+
+
+<div class="card">
+<img src="product1.jpg">
+<h3>cadre</h3> 
+<p>cadeau de reussite</p>
+<p class="price">1000 دج</p>
+
+<button onclick="order('Ayla Planner')">
+اطلب الآن
+</button>
+</div>
+
+
+</section>
+
+
+<footer>
+© 2026 Ayla Planners
+</footer>
+
+
+<script>
+
+function order(product){
+
+let phone="213698591063s";
+
+let message="السلام عليكم، أريد طلب: "+product;
+
+window.open(
+"https://wa.me/"+phone+"?text="+encodeURIComponent(message)
+);
+
+}
+
+</script>
+
+</body>
+</html>
